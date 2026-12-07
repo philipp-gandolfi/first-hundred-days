@@ -1,0 +1,101 @@
+day,date,weekday,phase,type,title,status
+1,2026-12-14,Monday,1,Offer,The 25-invoice check: offer page on free-time-clock,planned
+2,2026-12-15,Tuesday,1,Kickoff,"Open the hub: purpose, two tracks, rules and log",planned
+3,2026-12-16,Wednesday,1,Inventory,"Inventory of all public repositories, with a decision for each",planned
+4,2026-12-17,Thursday,1,Tool,"clock-contract v0.1: schema, three statuses, one fixture, one test",planned
+5,2026-12-18,Friday,1,Tool,free-time-clock: worksheet for checking 25 invoices by hand,planned
+6,2026-12-19,Saturday,1,Finding (draft),"Unclocked, draft: first entries, every date with its source",planned
+7,2026-12-20,Sunday,1,Weekly account and care,Weekly account 1,planned
+8,2026-12-21,Monday,1,Decision,"Decision record: two tracks, no city ranking",planned
+9,2026-12-22,Tuesday,1,Tool,"free-time-clock: how invoices are handled, and what we agree before a check",planned
+10,2026-12-23,Wednesday,1,Tool,clock-contract: validator for a whole file,planned
+11,2026-12-24,Thursday,1,Light care,clock-contract: issue form for ten sourced rows,planned
+12,2026-12-25,Friday,1,Light care,"Plain-language glossary: runs, stopped, cannot say",planned
+13,2026-12-26,Saturday,1,Proof,Second-model review of the validator and the worksheet,planned
+14,2026-12-27,Sunday,1,Weekly account and care,Weekly account 2,planned
+15,2026-12-28,Monday,1,Cleanup,"Repository cleanup, batch 1: archive or mark as example",planned
+16,2026-12-29,Tuesday,1,Finding (draft),Unclocked: entries from the existing clocks,planned
+17,2026-12-30,Wednesday,1,Proof,Unclocked: every link checked in CI,planned
+18,2026-12-31,Thursday,1,Delivery,Open checklists: Five Questions and Four Kinds of Result (CC BY 4.0),planned
+19,2027-01-01,Friday,1,Profile,Profile header and pinned repositories,planned
+20,2027-01-02,Saturday,1,Delivery,Releases: clock-contract v0.1 and free-time-clock; cleanup batch 2,planned
+21,2027-01-03,Sunday,1,Weekly account and care,Weekly account 3,planned
+22,2027-01-04,Monday,1,Public launch,Public launch: Unclocked,planned
+23,2027-01-05,Tuesday,1,Tool,Issue form: report a clock,planned
+24,2027-01-06,Wednesday,1,Exchange,Upstream contribution: help first,planned
+25,2027-01-07,Thursday,1,Delivery,"The first 25-invoice check, or one change to the offer",planned
+26,2027-01-08,Friday,1,Delivery,Version 0.2: one change based on first feedback,planned
+27,2027-01-09,Saturday,1,Finding,Finding: what a blank date cannot tell you,planned
+28,2027-01-10,Sunday,1,Weekly account and care,"Weekly account 4, with anonymous response counts",planned
+29,2027-01-11,Monday,1,Close the loop,How the check works,planned
+30,2027-01-12,Tuesday,1,Gate 1,Gate 1: 30-day review,gate
+31,2027-01-13,Wednesday,2,Phase 2 kickoff,Phase 2 kickoff: act on Gate 1,candidate
+32,2027-01-14,Thursday,2,Exchange,Exchange: act on Gate 1,candidate
+33,2027-01-15,Friday,2,Delivery,Delivery: act on Gate 1,candidate
+34,2027-01-16,Saturday,2,Finding,Finding: act on Gate 1,candidate
+35,2027-01-17,Sunday,2,Weekly account and care,Weekly account 5,candidate
+36,2027-01-18,Monday,2,Light care,Light care day,candidate
+37,2027-01-19,Tuesday,2,Tool,"Tool: Unclocked: Houston and Dallas, if the cities publish the dates",candidate
+38,2027-01-20,Wednesday,2,Proof,"Proof: Unclocked: Houston and Dallas, if the cities publish the dates",candidate
+39,2027-01-21,Thursday,2,Exchange,"Exchange: Unclocked: Houston and Dallas, if the cities publish the dates",candidate
+40,2027-01-22,Friday,2,Delivery,"Delivery: Unclocked: Houston and Dallas, if the cities publish the dates",candidate
+41,2027-01-23,Saturday,2,Finding,"Finding: Unclocked: Houston and Dallas, if the cities publish the dates",candidate
+42,2027-01-24,Sunday,2,Weekly account and care,Weekly account 6,candidate
+43,2027-01-25,Monday,2,Friction,Friction: ten sourced rows: the validator as a GitHub Action,candidate
+44,2027-01-26,Tuesday,2,Tool,Tool: ten sourced rows: the validator as a GitHub Action,candidate
+45,2027-01-27,Wednesday,2,Public launch,"Second launch: Unclocked, version 2",candidate
+46,2027-01-28,Thursday,2,Exchange,Exchange: ten sourced rows: the validator as a GitHub Action,candidate
+47,2027-01-29,Friday,2,Delivery,Delivery: ten sourced rows: the validator as a GitHub Action,candidate
+48,2027-01-30,Saturday,2,Finding,Finding: ten sourced rows: the validator as a GitHub Action,candidate
+49,2027-01-31,Sunday,2,Weekly account and care,Weekly account 7,candidate
+50,2027-02-01,Monday,2,Friction,Friction: free-time-clock: what the first checks taught,candidate
+51,2027-02-02,Tuesday,2,Tool,Tool: free-time-clock: what the first checks taught,candidate
+52,2027-02-03,Wednesday,2,Proof,Proof: free-time-clock: what the first checks taught,candidate
+53,2027-02-04,Thursday,2,Exchange,Exchange: free-time-clock: what the first checks taught,candidate
+54,2027-02-05,Friday,2,Delivery,Delivery: free-time-clock: what the first checks taught,candidate
+55,2027-02-06,Saturday,2,Finding,Finding: free-time-clock: what the first checks taught,candidate
+56,2027-02-07,Sunday,2,Weekly account and care,Weekly account 8,candidate
+57,2027-02-08,Monday,2,Friction,Friction: deliver a check; prepare Gate 2,candidate
+58,2027-02-09,Tuesday,2,Tool,Tool: deliver a check; prepare Gate 2,candidate
+59,2027-02-10,Wednesday,2,Proof,Proof: deliver a check; prepare Gate 2,candidate
+60,2027-02-11,Thursday,2,Gate 2,Gate 2: 60-day review,gate
+61,2027-02-12,Friday,3,Phase 3 kickoff,Phase 3 kickoff: act on Gate 2,candidate
+62,2027-02-13,Saturday,3,Finding,Finding: act on Gate 2,candidate
+63,2027-02-14,Sunday,3,Weekly account and care,Weekly account 9,candidate
+64,2027-02-15,Monday,3,Light care,Light care day,candidate
+65,2027-02-16,Tuesday,3,Tool,Tool: one defined AI job: read synthetic invoices into the worksheet,candidate
+66,2027-02-17,Wednesday,3,Proof,Proof: one defined AI job: read synthetic invoices into the worksheet,candidate
+67,2027-02-18,Thursday,3,Exchange,Exchange: one defined AI job: read synthetic invoices into the worksheet,candidate
+68,2027-02-19,Friday,3,Delivery,Delivery: one defined AI job: read synthetic invoices into the worksheet,candidate
+69,2027-02-20,Saturday,3,Finding,Finding: one defined AI job: read synthetic invoices into the worksheet,candidate
+70,2027-02-21,Sunday,3,Weekly account and care,Weekly account 10,candidate
+71,2027-02-22,Monday,3,Friction,Friction: the AI job against the hand check: false flags and time counted,candidate
+72,2027-02-23,Tuesday,3,Tool,Tool: the AI job against the hand check: false flags and time counted,candidate
+73,2027-02-24,Wednesday,3,Proof,Proof: the AI job against the hand check: false flags and time counted,candidate
+74,2027-02-25,Thursday,3,Exchange,Exchange: the AI job against the hand check: false flags and time counted,candidate
+75,2027-02-26,Friday,3,Delivery,Delivery: the AI job against the hand check: false flags and time counted,candidate
+76,2027-02-27,Saturday,3,Finding,Finding: the AI job against the hand check: false flags and time counted,candidate
+77,2027-02-28,Sunday,3,Weekly account and care,Weekly account 11,candidate
+78,2027-03-01,Monday,3,Friction,Friction: deepen what got a yes,candidate
+79,2027-03-02,Tuesday,3,Tool,Tool: deepen what got a yes,candidate
+80,2027-03-03,Wednesday,3,Proof,Proof: deepen what got a yes,candidate
+81,2027-03-04,Thursday,3,Exchange,Exchange: deepen what got a yes,candidate
+82,2027-03-05,Friday,3,Delivery,Delivery: deepen what got a yes,candidate
+83,2027-03-06,Saturday,3,Finding,Finding: deepen what got a yes,candidate
+84,2027-03-07,Sunday,3,Weekly account and care,Weekly account 12,candidate
+85,2027-03-08,Monday,3,Friction,Friction: care commitments: who keeps which tool running,candidate
+86,2027-03-09,Tuesday,3,Tool,Tool: care commitments: who keeps which tool running,candidate
+87,2027-03-10,Wednesday,3,Proof,Proof: care commitments: who keeps which tool running,candidate
+88,2027-03-11,Thursday,3,Exchange,Exchange: care commitments: who keeps which tool running,candidate
+89,2027-03-12,Friday,3,Delivery,Delivery: care commitments: who keeps which tool running,candidate
+90,2027-03-13,Saturday,3,Finding,Finding: care commitments: who keeps which tool running,candidate
+91,2027-03-14,Sunday,3,Weekly account and care,Weekly account 13,candidate
+92,2027-03-15,Monday,3,Friction,Friction: prepare the 100-day account; clock-contract v1.0 candidate,candidate
+93,2027-03-16,Tuesday,3,Tool,Tool: prepare the 100-day account; clock-contract v1.0 candidate,candidate
+94,2027-03-17,Wednesday,3,Proof,Proof: prepare the 100-day account; clock-contract v1.0 candidate,candidate
+95,2027-03-18,Thursday,3,Exchange,Exchange: prepare the 100-day account; clock-contract v1.0 candidate,candidate
+96,2027-03-19,Friday,3,Delivery,Delivery: prepare the 100-day account; clock-contract v1.0 candidate,candidate
+97,2027-03-20,Saturday,3,Finding,Finding: prepare the 100-day account; clock-contract v1.0 candidate,candidate
+98,2027-03-21,Sunday,3,Weekly account and care,Weekly account 14,candidate
+99,2027-03-22,Monday,3,Proof,Second-model review of the 100-day account,candidate
+100,2027-03-23,Tuesday,3,Gate 3,Gate 3: the 100-day account,gate

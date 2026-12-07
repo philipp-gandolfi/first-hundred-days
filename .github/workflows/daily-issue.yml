@@ -1,0 +1,65 @@
+name: daily issue
+
+# Opens the issue for today's entry in plan/calendar.csv and assigns it to the
+# repository owner. Runs at 07:07 Zurich time (06:07 UTC; the plan ends on
+# March 23, 2027, before Europe switches to summer time). A minute past the
+# hour avoids the busiest moment for scheduled workflows.
+#
+# Uses only the built-in GITHUB_TOKEN. Because github-actions[bot] opens the
+# issue, the owner gets a notification; actions taken with the owner's own
+# token would not notify the owner.
+#
+# A scheduled run also opens a missing issue for the two previous days, because
+# GitHub does not repeat a dropped scheduled run. Passing API errors are retried.
+#
+# Run by hand (Actions > daily issue > Run workflow) to open the issue of a given
+# date. Tick "dry run" to only preview it.
+
+on:
+  schedule:
+    - cron: "7 6 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date as YYYY-MM-DD (empty: today in Zurich and any missing issue of the two days before)"
+        required: false
+        default: ""
+        type: string
+      dry_run:
+        description: "Only show the issue, do not open it"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  open:
+    name: Open today's issue
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read # read plan/calendar.csv
+      issues: write # open the issue and create missing labels
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - name: Self-test
+        run: python .github/scripts/daily_issue.py --self-test
+      - name: Open the issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPOSITORY: ${{ github.repository }}
+          ASSIGNEE: ${{ github.repository_owner }}
+          INPUT_DATE: ${{ inputs.date }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python .github/scripts/daily_issue.py --calendar plan/calendar.csv
